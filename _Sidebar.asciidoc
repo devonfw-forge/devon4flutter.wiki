@@ -1,8 +1,9 @@
 == General
 
-== flutter
-
+== Flutter
 === link:flutter[Introduction to Flutter]
-=== link:getting_started[Getting started]
 === link:bloc[BLoC]
 === link:project_structure[Project structure]
+
+== Tutorial
+=== link:getting_started[Getting started]
