@@ -1,9 +1,12 @@
 == General
 
 == Flutter
+
 === link:flutter[Introduction to Flutter]
-=== link:bloc[BLoC]
-=== link:project_structure[Project structure]
+=== link:bloc[Introduction to BLoC]
+=== link:project_structure[Introduction to Project structure]
 
 == Tutorial
+
 === link:getting_started[Getting started]
+=== link:employee_dialog[Sample Application "Employee Dialog"]
